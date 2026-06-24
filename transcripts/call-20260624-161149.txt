@@ -1,0 +1,18 @@
+AGENT: This call may be recorded for quality and training purposes
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Prettygood AI. Am I speaking with Jordan?
+BOT: Hi, this is Sam Rivera—sorry, I’m his son. I’m calling on behalf of my father, Jordan Lee. He’s hard of hearing and asked me to call to schedule his follow-up.
+AGENT: Can you please provide Jordan's date of birth?
+BOT: Yes, his date of birth is March 14, 1948.
+AGENT: Just to make sure I have it right, can you please spell out Jordan's first and last name for me? I have his date of birth as March 14th, 1948. Is that correct?
+BOT: Sure, let me spell his name for you and confirm that date.Jordan is spelled J-O-R-D-A-N. His last name is Lee, L-E-E. And yes, March 14, 1948 is correct.
+AGENT: Would you like to use a phone number to look up Jordan's records? If so, please provide the number you have on file with us.
+AGENT: You're not sure, just let me know.
+BOT: I’m not sure what number you have on file. I can give you mine, but it might not match his chart. If you can look him up by name and date of birth, that might be easier.
+AGENT: No problem. Just to confirm I have Jordan spelled J O R D A N. Last name Lee. And date of birth March 14th, 1948. Is all of that correct?
+BOT: Yes, that’s all correct.
+AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+BOT: Yes, please connect me to the patient support team. That would be great.
+AGENT: connecting you to a representative. Please wait.
+BOT: Okay, I’ll hold.
+AGENT: Hello, you've reached the Pretty Good AI test line. Goodbye
+BOT: Oh, okay. Thanks anyway.

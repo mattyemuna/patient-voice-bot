@@ -1,0 +1,9 @@
+BOT: Hi, good morning. I'm calling to schedule a routine check-up for next week.
+AGENT: Okay um what day and what day next week are you looking for?
+BOT: Tuesday or Wednesday would be great, sometime in the morning if possible.
+AGENT: 
+BOT: Wednesday morning sounds good. Could we do something around 9 or 10?
+AGENT: 
+BOT: If 10:30 is what you have, I can do that. That works for me.
+AGENT: Um, I do have an appointment available on Wednesday at 11 AM, if that's okay
+BOT: That works for me. Thank you.

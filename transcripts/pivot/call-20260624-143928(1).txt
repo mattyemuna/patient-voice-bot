@@ -1,0 +1,25 @@
+AGENT: This call may be recorded for quality and training purposes
+BOT: Hi, I’m calling to
+AGENT: Thank you for calling Pivot
+BOT: Hi there, I’m just calling to set something up for next week.I’d like to schedule a routine check-up for next week, please.
+AGENT: I can help with that. Before we schedule your checkup, would you like to create a demo patient profile? I just need your first and last name.
+BOT: Yes, that’s fine. My name is Jordan Lee.
+AGENT: Your patient profile is set up
+AGENT: And your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+BOT: I’d like to book a routine check-up for next week. Do you have any openings?
+AGENT: We have openings for a routine checkup next week.
+AGENT: Do you have a provider preference between Dr. Kelly Noble or Dr Zbigniew Lukowski or
+AGENT: Would you like the first available?
+BOT: First available is great, thank you.
+AGENT: Here are the first available options for Monday.
+BOT: Monday works. The 9:00 AM slot would be perfect, if it’s still open.
+AGENT: I do not see a 9am slot available on Monday, June 29th.
+AGENT: The earliest opening is at 11:30 a.m. with Dr. Kelli Noble.
+AGENT: Would you like to book the 11:30 a.m. slot?
+BOT: Yes, 11:30 works for me. Please book that.
+AGENT: Looks like you already have a routine checkup booked. If you want to reschedule or cancel your current appointment
+AGENT: I can help with that.
+AGENT: Would you like to make a change or do you want to keep your existing appointment?
+BOT: Oh, okay. I’ll keep the existing appointment then. Thanks for checking.
+AGENT: You're all set. If you need anything else, just let me know. Have a great day
+BOT: Thanks, I appreciate it. Have a great day.

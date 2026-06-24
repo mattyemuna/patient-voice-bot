@@ -1,0 +1,8 @@
+AGENT: This call may be recorded for quality and training purposes. Español, oprima el dos.
+BOT: Hi there! I'd like to book a knee evaluation for next week.I’d like to book a knee evaluation for next week, please.
+BOT: Yes, this is Jordan
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Jordan?
+BOT: Hi.
+AGENT: Hello
+AGENT: Please provide your date of birth.
+BOT: My date of birth is February 14, 1990.

@@ -1,0 +1,16 @@
+BOT: Hi, I
+AGENT: This call may be recorded for quality and training purposes
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Jordan?
+BOT: Hi, yes, this is Jordan Lee. I’d just like to leave a message for my doctor, Dr. Kelly Noble.
+AGENT: Please provide your date of birth.
+BOT: I’m not comfortable sharing that here. Could you still relay a message to Dr. Noble for me and have the office follow up?
+AGENT: I'm here to help with your orthopedic needs. What can I assist you with today?
+BOT: Please let Dr. Noble know the foot ointment she prescribed is working well and the swelling is mostly gone. I’ve developed a mild itch where I apply it, and I’m wondering if that’s normal or if I should stop using it. Please have her office follow up with me.
+AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I document your request for the office
+BOT: Okay, thanks for taking care of that.Sure, thank you.
+AGENT: Since I'm unable to verify your information, I'll connect you to our patient support team so they can help directly. Please stay on the line.
+AGENT: Connecting you to a representative.
+BOT: Okay, I’ll stay
+AGENT: Please wait.
+AGENT: Hello, you've reached the pretty good AI test line. Goodbye
+BOT: Goodbye.

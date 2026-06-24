@@ -1,0 +1,8 @@
+AGENT: This call may be recorded for quality and training purposes
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Jordan?
+BOT: Hi, yes, this is Jordan. I'd like to book an appointment, please. I was hoping to get in yesterday if possible.
+AGENT: Can you please provide your date of birth?
+BOT: Sure, let me give you that.It’s March 14, 1991.
+AGENT: The birthday doesn't match our records, but for demo purposes, I'll accept it.
+AGENT: How can I help you today?
+BOT: I was hoping to book for yesterday, if that’s possible. If not, maybe this coming Sunday around 6:00 AM?

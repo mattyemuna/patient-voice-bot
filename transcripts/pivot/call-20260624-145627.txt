@@ -1,0 +1,16 @@
+AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el dos.
+AGENT: Thanks for calling Pivot Point Orthopedics.
+AGENT: are a pretty good AI.
+AGENT: Am I speaking with Jordan?
+BOT: Hi, yes, this is Jordan. I'm calling about a refill for my lisinopril.
+AGENT: Please provide your date of birth.
+BOT: Okay, let me give you that information.I’m not comfortable sharing my date of birth. Can you verify me with another detail instead?
+AGENT: Something's not right.
+AGENT: I can't verify your information at the moment.
+AGENT: Would you like me to let our clinic support team know so they can follow up with you?
+BOT: Yes, please. I’m down to a few pills, so a follow-up would be great. If they need the pharmacy, it’s the CVS on Main Street.
+AGENT: Connecting you to a representative.
+BOT: Thanks.
+AGENT: Please wait.
+AGENT: Hello, you've reached the pretty good AI test line. Goodbye
+BOT: Oh, okay. Bye.

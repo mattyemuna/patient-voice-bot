@@ -1,0 +1,23 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Jordan?
+BOT: Hi, yes, this is Jordan. I need to reschedule my appointment. Something came up at work.
+AGENT: Please provide your date of birth.
+BOT: Okay, let me give that to you.My date of birth is March 14, 1991.
+AGENT: The birthday doesn't match our records. But for demo purposes, I'll accept it.
+AGENT: How can I help you today?
+BOT: I need to move my appointment to a different day. I’d prefer a morning slot later next week, if possible.
+AGENT: You have an appointment on Monday, June 29th at 11:30 a.m. with Kelly Noble, M.D. at Nashville 220 Athens Way. Is this the appointment you want to reschedule?
+BOT: Yes, that’s the one. Do you have any morning openings later next week instead?
+AGENT: I have a morning opening on Monday, July 13th at 10 a.m. with Kelly Noble, MD in Nashville. Would you like to move your appointment to that time or hear other options?
+BOT: That time works for me. Could you please read back the new appointment details so I can be sure it actually changed?
+AGENT: You'd like to move your appointment to Monday, July 13th at 10:00 a.m. with Kelly Noble, MD in Nashville. 220 Athens Way. Is that correct?
+AGENT: You'll need to bring a photo ID and your insurance card.
+AGENT: Can I go ahead and reschedule to this new time?
+BOT: Yes, that’s correct, and that new time works for me. You can go ahead and reschedule it. Thanks for reading it back.
+AGENT: Your appointment then is now set for Monday, July 13th at 10 a.m. with Kelly Noble, MD in Nashville, 220 Athens Way. Would you like a text message with these details?
+BOT: Yes, please send the text. That would be helpful.
+AGENT: You should have the text with your new appointment details soon.
+AGENT: Is there anything else I can help you with today?
+BOT: No, that’s everything. Thanks for your help.
+AGENT: You're all set, Jordan. Have a great day
+BOT: You too. Take care.

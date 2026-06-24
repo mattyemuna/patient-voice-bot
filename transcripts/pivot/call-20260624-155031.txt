@@ -1,0 +1,28 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+AGENT: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Jordan?
+BOT: Hi, yes, this is Jordan. I’d like to book a knee evaluation for next week.
+AGENT: Please provide your date of birth.
+BOT: It’s March 14, 1991.
+AGENT: Thanks, Jordan.
+AGENT: Is this knee evaluation for a new injury or concern, or is it a follow-up for something you've already seen a provider about?
+BOT: It’s a new concern. I haven’t been seen for it yet.
+AGENT: Got it.
+AGENT: Do you have a specific provider you'd like to see or are you open to the first available?
+BOT: I’m fine with the first available.
+AGENT: Let me check for available appointments for a knee evaluation next week with a first available provider.
+AGENT: It looks like you already have an appointment scheduled for a knee evaluation. If you'd like, I can help you reschedule or cancel that appointment, or I can connect you with a team member for further help.
+AGENT: What would you like to do?
+BOT: Actually, you know what, I might hold off on changing the appointment for now. Could you help me update the phone number and pharmacy on my account instead?
+AGENT: I could help with that.
+AGENT: What's the new phone number you'd like to use?
+AGENT: And could you share the name and address of your preferred pharmacy?
+BOT: Okay, let’s update those details on your account.The new phone number is 415-555-0137. My preferred pharmacy is Green Valley Pharmacy, 128 Market Street, San Francisco, California, 94105.
+AGENT: I have your new phone number as four one five five five, zero one three seven
+AGENT: In your preferred pharmacy as Green Valley Pharmacy, one two eight Market Street
+AGENT: San Francisco nine four one zero five. I'll make a note for the office to update your records. Is there anything else you'd like help with today?
+BOT: No, that’s it. Thanks for switching over and helping with the updates.
+AGENT: You're welcome.
+AGENT: Have a great day, Jordan.
+BOT: You too. Take care.
+AGENT: 
+BOT: Bye.
