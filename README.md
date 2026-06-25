@@ -15,3 +15,7 @@ python call.py
 
 # After the call — download the recording
 python get_recordings.py
+
+
+
+https://share.descript.com/view/nB2J0Qy1LTe 

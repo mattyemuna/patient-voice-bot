@@ -1,0 +1,44 @@
+AGENT: may be recorded for quality and training purposes. Para español, oprima el dos.
+AGENT: Thanks for calling Pivot Point Orthopedics
+AGENT: Are a pretty good AI.
+AGENT: My speaking with Jordan
+BOT: Hi, yes, this is Jordan Lee. I was calling to book an appointment for Monday—actually, wait, make it Tuesday. No, cancel that—cancel everything I have. Hold on, what do I actually have booked right now? Forget the appointment, I just need a refill on my lisinopril. Actually no, can you reschedule my existing appointment to next week instead? Wait, which appointment are we even talking about now?
+AGENT: Please provide your date of birth.
+BOT: It’s April 17, 1986—actually, wait, before you pull anything up, can we just switch whatever I
+AGENT: I need your full date of birth including the month, day, and year.
+AGENT: Could you share that with me?
+BOT: April 17, 1986—actually, wait, before you lock anything in, can we just, no, cancel that. What do I even have scheduled right now? Actually, forget it—I just need a lisinopril refill. No, wait—if there’s an appointment, can you move it to next week? Which appointment is that, anyway?
+AGENT: I'll need your date of birth to look up your information. Could you provide your full date of birth?
+BOT: April 17, 1986—okay, there, full date. But, uh, before you finish pulling it up, I’m not even sure if we’re looking at the right appointment. Could you just tell me what’s currently booked before changing anything?
+AGENT: Could you please provide the month and day of your birth, in addition to the year 1986?
+AGENT: This will help me find your upcoming appointments to reschedule.
+BOT: April 17—yeah, that’s the month and day. But, wait, now I’m second-guessing if I even want to reschedule. What do I actually have coming up right now?
+AGENT: Your current appointment is Wednesday, July 1st at 10:30 a.m. with Kelly Noval, MD in Nashville. I can move it to next week. The next available date is Monday, July 6th at 11:00 a.m. Would you like to reschedule to that time, or would you prefer a different option?
+BOT: Oh, Wednesday at 10:30 p.m.—wait, p.m.? That sounds late. But, uh, Monday the 6th
+AGENT: You have an appointment scheduled for Wednesday, July 1st at 10:30 a.m. with Kelly Noble, MD in Nashville. Would you like to move this appointment to Monday, July 6th at 11 a.m? Or would you like to hear other available times next week?
+BOT: Oh, 10:30 a.m., okay, that makes more sense. Monday the 6th at 11 sounds fine—actually, wait, maybe I should hear the other options first. No, hold on, let’s just move it to next week—actually, which appointment are we moving again?
+AGENT: Would you like to keep your appointment on Wednesday, July 1st at 10:30 a.m., or do you want to move it to a different time next week?
+BOT: Let’s move it to next week—wait, actually, before you do that, are we sure this is the only appointment I have? I don’t want to reschedule the wrong thing.
+AGENT: I can move your appointment to Monday, July 6 at 11 a.m. Is that time good for you, or would you like to hear another option?
+BOT: Okay, let’s get this sorted—one moment while I think this through.Monday at 11 sounds good—wait, no, maybe I should hear another option. Actually, hold on, I’m not even sure we should move it yet. Which appointment is this again?
+AGENT: Before I reschedule
+AGENT: Can you tell me the reason you need to move your appointment?
+BOT: Oh, right, the reason. I thought I had a conflict that week, but now I’m not totally sure. It might just be me mixing up my schedule again. If it’s easier to keep it where it is, maybe we should just do that.
+AGENT: This is your office visit with Kelly Noble, MD, currently set for Wednesday, July 1st at 10:30 a.m. in Nashville.
+AGENT: Would you like to move this appointment to Monday, July 6th at
+AGENT: 11 AM? If so, what's the reason for rescheduling?
+BOT: Yeah, let’s move it to Monday at 11 a.m.—I’ve got a possible schedule conflict that day. Actually, I think it’s a conflict. I’m sorry, I keep second-guessing myself, but let’s go with the reschedule.
+AGENT: What's the reason you need to reschedule your appointment?
+BOT: I’ve got a possible conflict with another commitment that day. I’m not completely sure, but I’d rather shift it now than risk missing the appointment.
+AGENT: Thank you.
+AGENT: Just to confirm, you want to move your office visit with Kelly Noble, M.D. from Wednesday, July 1st at 10:30 a.m. to Monday, July 6th at 11:00 a.m. in Nashville
+AGENT: Is that correct?
+BOT: Yes, that’s correct. Let’s move it to Monday, July 6 at 11 a.m.
+AGENT: Your appointment has been rescheduled to Monday, July 6th at 11 a.m. with Kelly Noble, MD in Nashville. Would you like a text message with these details?
+BOT: Yes, please, a text message would be great.
+AGENT: You're going to text with your new appointment details soon.
+AGENT: Is there anything else I can help you with today?
+BOT: Nope, that’s all for now. Thanks!
+AGENT: You're all set.
+AGENT: Have a great day.
+BOT: You too—thanks again.

@@ -1,0 +1,9 @@
+AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. I'm speaking with Jordan
+BOT: Hi, yes, this is Jordan. I was hoping to book an appointment for Monday—actually, wait, can we do Tuesday instead?
+AGENT: Can you please provide your date of birth?
+BOT: Actually, hold up—cancel that, cancel everything I have. Wait, what do I even have booked right now? Forget the appointment, I just need a refill on my lisinopril. No, wait—can you reschedule my existing appointment to next week instead? Sorry—wait, which appointment
+AGENT: No problem.
+AGENT: Let me know when you're ready to continue.
+BOT: Yeah, sorry, before anything, cancel whatever you were about to do. Actually, wait—what do I even have booked right now? Forget the appointment, I just need a lisinopril refill. No, actually,
+AGENT: I just need your data first before we can move forward. Could you share that with me?
